@@ -7,6 +7,7 @@
     <columns>pharos__Type__c</columns>
     <columns>pharos__Area__c</columns>
     <columns>pharos__Summary__c</columns>
+    <columns>pharos__Created_Timestamp__c</columns>
     <columns>pharos__Is_New__c</columns>
     <columns>pharos__Created_At__c</columns>
     <columns>pharos__First_Occurred_On__c</columns>
